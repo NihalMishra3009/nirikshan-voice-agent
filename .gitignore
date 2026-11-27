@@ -1,0 +1,69 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Security keys & certificates
+*.pem
+*.key
+*.p12
+*.crt
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ML artifacts & datasets (never commit large binaries or raw audio)
+ml/datasets/*
+!ml/datasets/.gitkeep
+ml/checkpoints/*
+!ml/checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.wav
+*.mp3
+*.flac
+
+# Logs & temp
+*.log
+logs/
+tmp/
+.tmp/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

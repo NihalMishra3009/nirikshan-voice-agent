@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.venv/
+frontend/
+ml/
+docs/
+logs/
+tmp/
+.tmp/
